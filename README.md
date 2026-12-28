@@ -3,10 +3,10 @@
 A modern, responsive, role-based pizza ordering and delivery web application built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS v4**, **ShadCN-style Radix UI components**, **Framer Motion**, **Recharts**, **Better Auth**, and **Sonner**.
 
 ## Live Demo & Repositories
-- **Live Website:** `https://your-pizzahub-client.vercel.app` *(update after deployment)*
-- **Live API Server:** `https://your-pizzahub-server.vercel.app` *(update after deployment)*
-- **Client Repository:** `https://github.com/<your-username>/pizzahub-client`
-- **Server Repository:** `https://github.com/<your-username>/pizzahub-server`
+- **Live Website:** `https://pizzahub-client-dusky.vercel.app` **
+- **Live API Server:** `https://api.pizzahub.atiqulhb.com` **
+- **Client Repository:** `https://github.com/atiqulhb/pizzahub-client`
+- **Server Repository:** `https://github.com/atiqulhb/pizzahub-server`
 
 ## Key Features
 - **Public Storefront:** Wood-fired pizza Hero Banner, dynamic Featured Menu Items (prioritizing **Premium** vendors), interactive 6-category explorer, *Why Choose PizzaHub?*, *How It Works*, and customer testimonials with smooth Framer Motion animations.
@@ -42,8 +42,8 @@ A modern, responsive, role-based pizza ordering and delivery web application bui
 ## Environment Variables
 Copy `.env.example` to `.env.local` (never commit `.env*` files):
 ```env
-NEXT_PUBLIC_API_URL=http://localhost:5000
-NEXT_PUBLIC_APP_URL=http://localhost:3000
+NEXT_PUBLIC_API_URL=https://api.pizzahub.atiqulhb.com
+NEXT_PUBLIC_APP_URL=https://pizzahub-client-dusky.vercel.app
 NEXT_PUBLIC_USE_DIRECT_API=false
 ```
 
