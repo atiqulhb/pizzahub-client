@@ -3,8 +3,8 @@
 A modern, responsive, role-based pizza ordering and delivery web application built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS v4**, **ShadCN-style Radix UI components**, **Framer Motion**, **Recharts**, **Better Auth**, and **Sonner**.
 
 ## Live Demo & Repositories
-- **Live Website:** `https://pizzahub-client-dusky.vercel.app` **
-- **Live API Server:** `https://api.pizzahub.atiqulhb.com` **
+- **Live Website:** `https://pizzahub-client-dusky.vercel.app`
+- **Live API Server:** `https://api.pizzahub.atiqulhb.com`
 - **Client Repository:** `https://github.com/atiqulhb/pizzahub-client`
 - **Server Repository:** `https://github.com/atiqulhb/pizzahub-server`
 
